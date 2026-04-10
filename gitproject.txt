@@ -1,0 +1,11 @@
+<!doctype html>
+<html>
+<head>
+<title>GIT AND GITHUB</title>
+</head>
+<body>
+<h2>Learning Git and Github</h2>
+<h3>four stages of pushing files from local to remote</h3>
+<h4>working directory</h4>
+</body>
+</html>
